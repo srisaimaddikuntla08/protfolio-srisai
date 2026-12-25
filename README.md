@@ -86,4 +86,4 @@ Hosted on Vercel with:
 - Root Directory: `v1`
 - Framework preset: Next.js
 - Build command: `npm run build`
-- Production domain: TBD (Vercel root directory `v1`)
+- Production domain: `srisai-portfolio.vercel.app`
