@@ -1,0 +1,47 @@
+{
+  "bar": {
+    "left": "02 / Courses & Certificates"
+  },
+  "titleParts": [{ "text": "COURSES & CERTIFICATES.", "style": "display" }],
+  "items": [
+    {
+      "badge": "Cert 01",
+      "title": "The Complete 2024 Web Development Bootcamp",
+      "context": "Udemy · Course completion certificate",
+      "detail": "Web development bootcamp completion certificate issued via Udemy.",
+      "links": [
+        {
+          "label": "Certificate",
+          "href": "https://drive.google.com/file/d/1i4GujpX7-RS44wYFyUI_6rnVkr502EPY/view",
+          "external": true
+        }
+      ]
+    },
+    {
+      "badge": "Cert 02",
+      "title": "The Complete ReactJs Course - Basics to Advanced",
+      "context": "Udemy · Course completion certificate",
+      "detail": "React course completion certificate covering basics through advanced concepts.",
+      "links": [
+        {
+          "label": "Certificate",
+          "href": "https://www.udemy.com/certificate/UC-84e5b840-597d-4518-88f4-17c731067a96/",
+          "external": true
+        }
+      ]
+    },
+    {
+      "badge": "Cert 03",
+      "title": "JavaScript from Basics to Advanced",
+      "context": "Udemy · Course completion certificate",
+      "detail": "JavaScript course completion certificate covering basics through advanced concepts.",
+      "links": [
+        {
+          "label": "Certificate",
+          "href": "https://www.udemy.com/certificate/UC-90e7f4c0-34b7-4600-ad8f-3cd7f3622256/",
+          "external": true
+        }
+      ]
+    }
+  ]
+}

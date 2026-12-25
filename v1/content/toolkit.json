@@ -1,0 +1,76 @@
+{
+  "bar": {
+    "left": "03 / Toolkit"
+  },
+  "title": "THE TOOLKIT",
+  "highlightWord": "toolkit",
+  "groups": [
+    {
+      "no": "01",
+      "title": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "HTML",
+        "CSS",
+        "Tailwind CSS",
+        "Vite",
+        "React Router",
+        "Redux Toolkit",
+        "Material UI"
+      ],
+      "tone": "lime"
+    },
+    {
+      "no": "02",
+      "title": "Backend & APIs",
+      "items": [
+        "Spring Boot",
+        "Spring Security",
+        "Spring Data JPA",
+        "RESTful APIs",
+        "OpenAPI/Swagger",
+        "Express",
+        "Bun",
+        "Node.js",
+        "JWT",
+        "BetterAuth",
+        "Axios",
+        "Socket.io",
+        "Stripe",
+        "OpenRouter (OpenAI SDK)"
+      ],
+      "tone": "blue"
+    },
+    {
+      "no": "03",
+      "title": "Languages & Databases",
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "C++",
+        "PostgreSQL",
+        "Prisma",
+        "MySQL",
+        "MongoDB (Mongoose)"
+      ],
+      "tone": "butter"
+    },
+    {
+      "no": "04",
+      "title": "Tools & Core CS",
+      "items": [
+        "Git",
+        "GitHub",
+        "Docker",
+        "Vercel",
+        "ESLint",
+        "OOP",
+        "Computer Networks",
+        "Operating Systems"
+      ],
+      "tone": "magenta"
+    }
+  ]
+}

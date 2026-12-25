@@ -1,0 +1,29 @@
+{
+  "topLine": "Software engineer · India",
+  "topRight": "Open to software engineering roles",
+  "nameLines": [
+    { "text": "SRISAI", "style": "fill" },
+    { "text": "MADDIKUNTLA", "style": "outline" }
+  ],
+  "statement": "I build React, TypeScript, and Spring Boot web applications.",
+  "note": "2025 B.Tech graduate focused on intuitive user experiences, responsive interfaces, and reliable REST APIs.",
+  "links": [
+    { "label": "GitHub", "href": "https://github.com/srisaimaddikuntla08", "external": true },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/srisai-maddikuntla-5720032a8/",
+      "external": true
+    },
+    { "label": "LeetCode", "href": "https://leetcode.com/sree0810", "external": true }
+  ],
+  "actions": [
+    { "label": "Let's connect", "href": "#contact", "variant": "primary", "arrow": "↓" },
+    {
+      "label": "Resume",
+      "href": "/Srisai_Maddikuntla_Resume.pdf",
+      "variant": "primary",
+      "arrow": "↗",
+      "external": true
+    }
+  ]
+}

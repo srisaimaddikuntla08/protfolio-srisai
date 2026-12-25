@@ -1,0 +1,31 @@
+{
+  "name": "Srisai Maddikuntla",
+  "shortName": "Srisai",
+  "initials": "SM",
+  "role": "Software engineer",
+  "location": "India",
+  "email": "srisaimaddikuntla801@gmail.com",
+  "availability": "Open to software engineering roles",
+  "url": "",
+  "title": "Srisai Maddikuntla · Software Engineer",
+  "description": "2025 B.Tech graduate building React, TypeScript, and Spring Boot web applications with a focus on intuitive user experiences and reliable APIs.",
+  "menuKicker": "Index",
+  "nav": [
+    { "label": "Summary", "href": "#about" },
+    { "label": "Courses", "href": "#achievements" },
+    { "label": "Toolkit", "href": "#skills" },
+    { "label": "Projects", "href": "#work" },
+    { "label": "Education", "href": "#education" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "socials": [
+    { "label": "GitHub", "href": "https://github.com/srisaimaddikuntla08", "external": true },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/srisai-maddikuntla-5720032a8/",
+      "external": true
+    },
+    { "label": "LeetCode", "href": "https://leetcode.com/sree0810", "external": true },
+    { "label": "Email", "href": "mailto:srisaimaddikuntla801@gmail.com" }
+  ]
+}

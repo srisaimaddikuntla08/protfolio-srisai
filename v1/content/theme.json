@@ -1,0 +1,41 @@
+{
+  "default": "brass",
+  "presets": {
+    "brass": {
+      "label": "Brass",
+      "colors": {
+        "ink": "#06090B",
+        "ink-2": "#0D1316",
+        "cream": "#F1E9D8",
+        "cream-2": "#E7DDC8",
+        "dim": "#C9BEAA",
+        "lime": "#D9AC55",
+        "blue": "#1F6B68",
+        "butter": "#E8CD83",
+        "pink": "#E2784B",
+        "pink-soft": "#F0AB86",
+        "pink-mid": "#D97A50",
+        "magenta": "#7E242E",
+        "mint": "#B7D6C4"
+      }
+    },
+    "chorus": {
+      "label": "Chorus",
+      "colors": {
+        "ink": "#0A0A0C",
+        "ink-2": "#141418",
+        "cream": "#F7F2E8",
+        "cream-2": "#EEE8DB",
+        "dim": "#C9C4B8",
+        "lime": "#D8FF3E",
+        "blue": "#2E5BFF",
+        "butter": "#FFE14D",
+        "pink": "#FF2E93",
+        "pink-soft": "#FFA6D6",
+        "pink-mid": "#FF4A9F",
+        "magenta": "#B8005F",
+        "mint": "#AAEEC4"
+      }
+    }
+  }
+}

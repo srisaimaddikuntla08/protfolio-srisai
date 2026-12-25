@@ -1,0 +1,47 @@
+{
+  "bar": {
+    "left": "06 / Contact"
+  },
+  "title": [{ "text": "CONTACT.", "style": "display" }],
+  "email": "srisaimaddikuntla801@gmail.com",
+  "copyLabel": "Copy email",
+  "copiedLabel": "Copied",
+  "backToTop": "Back to top",
+  "resume": {
+    "label": "Resume",
+    "href": "/Srisai_Maddikuntla_Resume.pdf",
+    "external": true
+  },
+  "form": {
+    "title": "Send a message",
+    "emailNote": "Prefer email? Use the address alongside or copy it.",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Your message",
+    "submitLabel": "Send message",
+    "sendingLabel": "Sending…",
+    "successTitle": "Message sent.",
+    "successBody": "Thanks for reaching out. I'll get back to you soon.",
+    "errorMessage": "Could not send your message. Please try email instead.",
+    "emailFallbackLabel": "Email me directly",
+    "privacyNote": "Your details are used only to reply to this message and are sent via Resend.",
+    "errors": {
+      "name": "Enter your name.",
+      "email": "Enter a valid email address.",
+      "message": "Enter a message between 10 and 2000 characters."
+    }
+  },
+  "links": [
+    { "label": "GitHub", "href": "https://github.com/srisaimaddikuntla08", "external": true },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/srisai-maddikuntla-5720032a8/",
+      "external": true
+    },
+    { "label": "LeetCode", "href": "https://leetcode.com/sree0810", "external": true }
+  ],
+  "footer": "© 2026 Srisai Maddikuntla · India"
+}

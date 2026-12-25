@@ -1,0 +1,450 @@
+{
+  "bar": {
+    "left": "04 / Projects"
+  },
+  "titleParts": [{ "text": "PROJECTS", "style": "fill" }],
+  "hint": "Scroll to travel",
+  "items": [
+    {
+      "slug": "aiwebbuilder",
+      "index": "01",
+      "name": "AIWebBuilder",
+      "tag": "Live",
+      "year": "2025",
+      "meta": "2025 / AI web app",
+      "type": "Personal project · Full-stack web app",
+      "stack": "React, TypeScript, Vite, Tailwind CSS, Express, Bun, Prisma, PostgreSQL, BetterAuth, Stripe, Docker",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "React Router",
+        "Axios",
+        "Express",
+        "Bun",
+        "Prisma",
+        "PostgreSQL",
+        "BetterAuth",
+        "Stripe",
+        "Docker"
+      ],
+      "blurb": "AI-powered website generator with prompt enhancement, responsive iframe previews, a bidirectional postMessage visual editor, HTML export, and Stripe credit packs.",
+      "facts": [
+        { "label": "Frontend", "value": "React, TypeScript, and Vite single-page app" },
+        { "label": "Editor", "value": "Phone, tablet, and desktop iframe previews with visual editing" },
+        { "label": "Backend", "value": "Express, Bun, Prisma, PostgreSQL, BetterAuth, and Stripe" }
+      ],
+      "links": [
+        { "label": "Live Demo", "href": "https://web-ai-builder-aztg.vercel.app/", "external": true },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/srisaimaddikuntla08/web-AI-BUILDER",
+          "external": true
+        }
+      ],
+      "tone": "blue",
+      "pattern": "nodes",
+      "timeline": "Dec 2025",
+      "status": "Live on Vercel",
+      "overview": "AIWebBuilder is a full-stack web application for turning text prompts into single-page HTML websites. It pairs a React, TypeScript, and Vite single-page frontend with an Express and Bun backend using Prisma, PostgreSQL, BetterAuth cookie sessions, OpenRouter via the OpenAI SDK, and Stripe Checkout credit packs.",
+      "problem": "Iterating on AI-generated landing pages often means copying raw HTML between a chat interface and an editor to inspect layouts or tweak styles. AIWebBuilder keeps prompt enhancement, multi-viewport previewing, direct visual edits, and HTML download inside one browser workflow.",
+      "highlights": [
+        "Built prompt enhancement and single-page HTML generation through the OpenAI SDK routed via OpenRouter.",
+        "Implemented responsive phone, tablet, and desktop iframe previews paired with a bidirectional postMessage visual element editor for text, class, padding, margin, color, and font-size updates.",
+        "Added one-click Blob-based index.html downloads, version history and rollback backend endpoints, and publish/unpublish community flows.",
+        "Integrated BetterAuth email/password authentication using HTTP-only cookie sessions alongside Prisma and PostgreSQL persistence.",
+        "Added Stripe Checkout and webhook handling for credit packs, and containerized the backend service with Docker."
+      ],
+      "architecture": [
+        {
+          "label": "SPA client",
+          "detail": "React, TypeScript, Vite, Tailwind CSS, React Router, Axios, Lucide React, and Sonner power the single-page interface and BetterAuth UI flows."
+        },
+        {
+          "label": "Live preview & editor",
+          "detail": "Responsive iframe views switch across phone, tablet, and desktop widths while a bidirectional postMessage bridge syncs live text, class, spacing, color, and font-size edits from the editor panel."
+        },
+        {
+          "label": "Generation API",
+          "detail": "An Express API running on Bun calls OpenRouter through the OpenAI SDK for prompt enhancement and single-page HTML generation, plus version history, rollback, and publish/unpublish endpoints."
+        },
+        {
+          "label": "Auth, data & billing",
+          "detail": "BetterAuth manages HTTP-only cookie sessions, Prisma persists user and project records in PostgreSQL via pg, and Stripe Checkout webhooks process credit packs."
+        }
+      ],
+      "challenges": [
+        {
+          "title": "Direct editing inside isolated previews",
+          "detail": "Using a bidirectional postMessage bridge lets the editor panel apply text, class, spacing, color, and font-size updates directly inside the preview iframe."
+        },
+        {
+          "title": "Session persistence across client and API",
+          "detail": "Pairing BetterAuth HTTP-only cookie sessions with Prisma and PostgreSQL keeps account state and saved website projects backed by relational storage."
+        },
+        {
+          "title": "Frontend and backend deployment split",
+          "detail": "Separating the Vite SPA frontend hosted on Vercel from the Dockerized Bun and Express backend keeps interactive previewing decoupled from database access, AI routing, and Stripe webhooks."
+        }
+      ],
+      "outcomes": [
+        "Deployed live on Vercel with a responsive mobile layout and zero horizontal overflow.",
+        "Source code published on GitHub with frontend SPA, backend API, Prisma schema, and Docker configuration."
+      ],
+      "stackGroups": [
+        {
+          "label": "Frontend",
+          "items": [
+            "React",
+            "TypeScript",
+            "Vite",
+            "Tailwind CSS",
+            "React Router",
+            "Axios",
+            "Lucide React",
+            "Sonner",
+            "ESLint"
+          ]
+        },
+        {
+          "label": "Backend & APIs",
+          "items": ["Bun", "Express", "TypeScript", "BetterAuth", "OpenRouter (OpenAI SDK)", "Stripe"]
+        },
+        {
+          "label": "Data & deployment",
+          "items": ["PostgreSQL", "Prisma", "Docker", "Vercel"]
+        }
+      ]
+    },
+    {
+      "slug": "banking-transaction-system",
+      "index": "02",
+      "name": "Banking Transaction System",
+      "tag": "In progress",
+      "year": "2026",
+      "meta": "2026 / Spring Boot API",
+      "type": "Personal project · Backend API",
+      "stack": "Java, Spring Boot, Spring Security, Spring Data JPA, JWT, MySQL, Lombok",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "Spring Web",
+        "Spring Security",
+        "Spring Data JPA",
+        "JWT",
+        "MySQL",
+        "Lombok"
+      ],
+      "blurb": "In-progress Spring Boot REST backend implementing user authentication, JWT authorization, BCrypt password hashing, request validation, and MySQL persistence for users and accounts.",
+      "facts": [
+        { "label": "Auth", "value": "Spring Security, JWT (HS256), and BCrypt password encoding" },
+        { "label": "Endpoints", "value": "/api/user (register, login, read) and /api/account (create, get)" },
+        { "label": "Persistence", "value": "UserEntity, Account, and UserRole stored in MySQL via JPA" }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/srisaimaddikuntla08/BANKING-TRANSACTION-SYSTEM",
+          "external": true
+        }
+      ],
+      "tone": "dark",
+      "pattern": "chain",
+      "timeline": "Jun 2026",
+      "status": "In progress",
+      "overview": "Banking Transaction System is an in-progress Java and Spring Boot REST API focused on foundational user and account management. It implements Spring Security authentication with a custom HS256 JWT filter, BCrypt password hashing, request validation, and MySQL persistence via Spring Data JPA.",
+      "problem": "Account-backed APIs require structured identity modeling, password hashing, input validation, and token-based access control before adding broader domain workflows. This build establishes the authentication, user, and account layer first.",
+      "highlights": [
+        "Implemented Spring Security configuration with SecurityConfig, a custom HS256 JwtFilter, BCryptPasswordEncoder, and CustomUserDetailService.",
+        "Permitted /api/user/** routes while protecting remaining API routes via JWT authentication.",
+        "Built UserController endpoints under /api/user (POST /register, POST /login, GET /read) with @Valid request validation.",
+        "Built AccountController endpoints under /api/account (POST /create, GET /get) for account creation and lookup.",
+        "Modeled UserEntity, Account, and UserRole entities persisted in MySQL using Spring Data JPA."
+      ],
+      "architecture": [
+        {
+          "label": "Security filter chain",
+          "detail": "SecurityConfig pairs BCryptPasswordEncoder and CustomUserDetailService with a custom HS256 JwtFilter, permitting /api/user/** and authenticating other routes with JWT."
+        },
+        {
+          "label": "User API (/api/user)",
+          "detail": "UserController handles POST /register, POST /login, and GET /read with @Valid input validation."
+        },
+        {
+          "label": "Account API (/api/account)",
+          "detail": "AccountController exposes POST /create and GET /get for account creation and retrieval behind the security layer."
+        },
+        {
+          "label": "JPA & MySQL storage",
+          "detail": "Spring Data JPA persists UserEntity, Account, and UserRole entities in MySQL."
+        }
+      ],
+      "challenges": [
+        {
+          "title": "Current project scope",
+          "detail": "The repository currently implements authentication, user registration/login/read, and account creation/lookup, with broader banking workflows left for future development."
+        },
+        {
+          "title": "Stateless token verification",
+          "detail": "Integrating a custom HS256 JwtFilter with CustomUserDetailService protects non-user routes through signed tokens."
+        }
+      ],
+      "outcomes": [
+        "Authentication, user, and account REST API layer published on GitHub as an in-progress Spring Boot build."
+      ],
+      "stackGroups": [
+        {
+          "label": "Backend & security",
+          "items": ["Java", "Spring Boot", "Spring Web", "Spring Security", "JWT", "Spring Validation"]
+        },
+        {
+          "label": "Data & tooling",
+          "items": ["Spring Data JPA", "MySQL", "Lombok"]
+        }
+      ]
+    },
+    {
+      "slug": "fitnesstracker-api",
+      "index": "03",
+      "name": "FitnessTracker API",
+      "tag": "",
+      "year": "2025–2026",
+      "meta": "2025–2026 / Spring Boot API",
+      "type": "Personal project · Backend API",
+      "stack": "Java, Spring Boot, Spring Security, Spring Data JPA, JWT, MySQL, OpenAPI/Swagger, Jib, Docker Compose",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "Spring Data JPA",
+        "JWT",
+        "MySQL",
+        "OpenAPI/Swagger",
+        "Jib",
+        "Docker Compose"
+      ],
+      "blurb": "Spring Boot backend API secured with Spring Security and JWT, backed by MySQL via Spring Data JPA, documented with OpenAPI/Swagger, and packaged with Jib and Docker Compose.",
+      "facts": [
+        { "label": "Security", "value": "Spring Security with JWT authentication" },
+        { "label": "Docs", "value": "OpenAPI/Swagger via springdoc-openapi" },
+        { "label": "Packaging", "value": "Jib container builds and Docker Compose" }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/srisaimaddikuntla08/FitnessTracker-Minorepo",
+          "external": true
+        }
+      ],
+      "tone": "mint",
+      "pattern": "bars",
+      "timeline": "Dec 2025 – Jan 2026",
+      "status": "Public GitHub repository",
+      "overview": "FitnessTracker API is a Java and Spring Boot backend repository combining MySQL persistence via Spring Data JPA, Spring Security with JWT authentication, OpenAPI/Swagger documentation via springdoc-openapi, and containerized packaging with Jib and Docker Compose.",
+      "highlights": [
+        "Built a Spring Boot backend API backed by MySQL using Spring Data JPA.",
+        "Integrated Spring Security and JWT authentication.",
+        "Added OpenAPI/Swagger API documentation with springdoc-openapi.",
+        "Configured Jib and Docker Compose for container image builds and local service setup."
+      ],
+      "stackGroups": [
+        {
+          "label": "Backend & security",
+          "items": ["Java", "Spring Boot", "Spring Security", "JWT", "OpenAPI/Swagger"]
+        },
+        {
+          "label": "Data & containers",
+          "items": ["Spring Data JPA", "MySQL", "Jib", "Docker Compose"]
+        }
+      ]
+    },
+    {
+      "slug": "habit-tracker",
+      "index": "04",
+      "name": "Habit Tracker",
+      "tag": "",
+      "year": "2025",
+      "meta": "2025 / React · Redux",
+      "type": "Personal project · Frontend web app",
+      "stack": "React, TypeScript, Vite, Redux Toolkit, React Redux, Material UI",
+      "tags": ["React", "TypeScript", "Vite", "Redux Toolkit", "React Redux", "Material UI"],
+      "blurb": "Frontend habit-tracking app focused on Redux Toolkit and React Redux state management with a Material UI interface built on React, TypeScript, and Vite.",
+      "facts": [
+        { "label": "State", "value": "Redux Toolkit and React Redux" },
+        { "label": "UI", "value": "Material UI components" },
+        { "label": "Build", "value": "React, TypeScript, and Vite" }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/srisaimaddikuntla08/redux",
+          "external": true
+        }
+      ],
+      "tone": "lime",
+      "pattern": "cells",
+      "timeline": "Nov 2025",
+      "status": "Public GitHub repository",
+      "overview": "Habit Tracker is a frontend web application focused on structured client-side state management with Redux Toolkit and React Redux. It pairs a typed React and Vite project setup with Material UI components.",
+      "highlights": [
+        "Managed client-side state centrally with Redux Toolkit and React Redux.",
+        "Built the interface using Material UI components on top of React and TypeScript.",
+        "Configured development and bundling with Vite."
+      ],
+      "stackGroups": [
+        {
+          "label": "Frontend & state",
+          "items": ["React", "TypeScript", "Redux Toolkit", "React Redux"]
+        },
+        {
+          "label": "UI & tooling",
+          "items": ["Material UI", "Vite"]
+        }
+      ]
+    },
+    {
+      "slug": "mystay",
+      "index": "05",
+      "name": "MyStay",
+      "tag": "",
+      "year": "2025",
+      "meta": "2025 / React · Clerk",
+      "type": "Personal project · Web app",
+      "stack": "React, Vite, Tailwind CSS, React Router, Clerk",
+      "tags": ["React", "Vite", "Tailwind CSS", "React Router", "Clerk"],
+      "blurb": "Web application organized with separate client and server directories, combining React, Vite, Tailwind CSS, React Router navigation, and Clerk authentication.",
+      "facts": [
+        { "label": "Structure", "value": "Separate client and server directories" },
+        { "label": "Auth", "value": "Clerk authentication" },
+        { "label": "Frontend", "value": "React, Vite, Tailwind CSS, and React Router" }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/srisaimaddikuntla08/Mystay0",
+          "external": true
+        }
+      ],
+      "tone": "butter",
+      "pattern": "blocks",
+      "timeline": "Nov 2025",
+      "status": "Public GitHub repository",
+      "overview": "MyStay is a web application repository organized into separate client and server directories. The frontend uses React, Vite, Tailwind CSS, and React Router paired with Clerk for authentication.",
+      "highlights": [
+        "Built the frontend with React, Vite, Tailwind CSS, and React Router.",
+        "Integrated Clerk for user authentication.",
+        "Structured the repository with separate client and server directories."
+      ],
+      "stackGroups": [
+        {
+          "label": "Frontend",
+          "items": ["React", "Vite", "Tailwind CSS", "React Router"]
+        },
+        {
+          "label": "Auth",
+          "items": ["Clerk"]
+        }
+      ]
+    },
+    {
+      "slug": "blog-platform",
+      "index": "06",
+      "name": "Blog Platform",
+      "tag": "",
+      "year": "2025",
+      "meta": "2025 / MERN + AI",
+      "type": "Personal project · Full-stack web app",
+      "stack": "React, Vite, Tailwind CSS, React Router, Axios, Quill, Marked, Express, MongoDB, Mongoose, JWT, Google GenAI SDK, ImageKit, Multer",
+      "tags": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Quill",
+        "Marked",
+        "Express",
+        "MongoDB",
+        "JWT",
+        "Google GenAI SDK",
+        "ImageKit"
+      ],
+      "blurb": "Full-stack MERN blogging platform with rich-text and Markdown tooling, JWT authentication, ImageKit media uploads, Google GenAI SDK integration, and motion libraries.",
+      "facts": [
+        { "label": "Frontend", "value": "React, Vite, Tailwind CSS, Quill, Marked, GSAP, Motion, Three.js" },
+        { "label": "Backend", "value": "Express, MongoDB (Mongoose), JWT, and Multer" },
+        { "label": "AI & media", "value": "Google GenAI SDK and ImageKit" }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/srisaimaddikuntla08/blog",
+          "external": true
+        }
+      ],
+      "tone": "magenta",
+      "pattern": "sheets",
+      "timeline": "Aug 2025",
+      "status": "Public GitHub repository",
+      "overview": "Blog Platform is a full-stack MERN and AI web application pairing a React, Vite, and Tailwind CSS frontend with an Express and MongoDB (Mongoose) backend. It incorporates Quill and Marked for rich-text and Markdown tooling, JWT authentication, Multer and ImageKit for media handling, Google GenAI SDK integration, and GSAP, Motion, and Three.js libraries.",
+      "highlights": [
+        "Built the client application with React, Vite, Tailwind CSS, React Router, and Axios.",
+        "Added rich-text and Markdown tooling with Quill and Marked alongside GSAP, Motion, and Three.js libraries.",
+        "Implemented the backend using Express, MongoDB via Mongoose, and JWT authentication.",
+        "Integrated Multer and ImageKit for media uploads and the Google GenAI SDK (@google/genai)."
+      ],
+      "stackGroups": [
+        {
+          "label": "Frontend & editing",
+          "items": ["React", "Vite", "Tailwind CSS", "React Router", "Axios", "Quill", "Marked"]
+        },
+        {
+          "label": "Motion & 3D",
+          "items": ["GSAP", "Motion", "Three.js"]
+        },
+        {
+          "label": "Backend, data & AI",
+          "items": ["Express", "MongoDB", "Mongoose", "JWT", "Google GenAI SDK", "ImageKit", "Multer"]
+        }
+      ]
+    },
+    {
+      "slug": "real-time-chat-app",
+      "index": "07",
+      "name": "Real-Time Chat App",
+      "tag": "",
+      "year": "2025",
+      "meta": "2025 / React · Socket.io",
+      "type": "Personal project · Web app",
+      "stack": "React, Vite, Tailwind CSS, React Router, Axios, Socket.io",
+      "tags": ["React", "Vite", "Tailwind CSS", "React Router", "Axios", "Socket.io"],
+      "blurb": "Real-time chat application built with React, Vite, Tailwind CSS, React Router, Axios, and Socket.io client communication.",
+      "facts": [
+        { "label": "Realtime", "value": "Socket.io client (socket.io-client)" },
+        { "label": "Frontend", "value": "React, Vite, Tailwind CSS, and React Router" },
+        { "label": "HTTP", "value": "Axios API requests" }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/srisaimaddikuntla08/Chat-app",
+          "external": true
+        }
+      ],
+      "tone": "cream",
+      "pattern": "waves",
+      "timeline": "May 2025",
+      "status": "Public GitHub repository",
+      "overview": "Real-Time Chat App is a chat web application pairing a React, Vite, and Tailwind CSS frontend with Axios requests and socket.io-client for real-time communication.",
+      "highlights": [
+        "Built the client interface with React, Vite, Tailwind CSS, and React Router.",
+        "Integrated Axios for HTTP API requests and socket.io-client for real-time communication."
+      ],
+      "stackGroups": [
+        {
+          "label": "Frontend & networking",
+          "items": ["React", "Vite", "Tailwind CSS", "React Router", "Axios", "Socket.io"]
+        }
+      ]
+    }
+  ]
+}

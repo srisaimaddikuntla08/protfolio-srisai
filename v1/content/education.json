@@ -1,0 +1,20 @@
+{
+  "bar": {
+    "left": "05 / Education"
+  },
+  "titleParts": [{ "text": "Education.", "style": "serif-plain" }],
+  "strip": [
+    {
+      "label": "B.Tech · 2021 – 2025",
+      "body": "Malla Reddy Institute of Technology and Science, Hyderabad, Telangana. Bachelor of Technology (B.Tech)."
+    },
+    {
+      "label": "Intermediate · 2019 – 2021",
+      "body": "Tejas Junior College, Hanumakonda, Telangana. Intermediate (MPC)."
+    },
+    {
+      "label": "Core CS & interests",
+      "body": "Object-Oriented Programming (OOP), Computer Networks, and Operating Systems. Interests: Cricket, Chess, and Competitive Programming."
+    }
+  ]
+}

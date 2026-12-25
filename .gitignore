@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# Next.js / build output
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# test output
+test-results/
+playwright-report/
+coverage/
+
+# local environment
+.env
+.env*.local
+.vercel/
+
+# logs and OS files
+*.log
+.DS_Store
+Thumbs.db
